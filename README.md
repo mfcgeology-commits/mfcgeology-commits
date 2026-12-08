@@ -1,6 +1,6 @@
 # MFC _Geological Consulting_
 
-Consultoría geológica integral 
+## Consultoría geológica integral  
 
 <!--
 **mfcgeology-commits/mfcgeology-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
